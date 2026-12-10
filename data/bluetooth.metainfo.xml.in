@@ -31,6 +31,19 @@
   <update_contact>contact_at_elementary.io</update_contact>
 
   <releases>
+    <release version="9.0.0" date="2026-12-09" urgency="medium">
+      <description>
+        <p>Minor updates:</p>
+        <ul>
+          <li>Updated translations</li>
+        </ul>
+      </description>
+      <issues>
+        <issue url="https://github.com/elementary/panel-bluetooth/issues/155">Indicator popover shows discovered, unpaired devices when system BT scan is on</issue>
+        <issue url="https://github.com/elementary/panel-bluetooth/issues/229">Missing tooltip</issue>
+      </issues>
+    </release>
+
     <release version="8.0.0" date="2024-08-21" urgency="medium">
       <description>
         <p>Minor updates:</p>
