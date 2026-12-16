@@ -16,7 +16,7 @@ Homepage: https://github.com/elementary/panel-bluetooth
 
 Package: io.elementary.panel.bluetooth
 Architecture: any
-Depends: io.elementary.bluetooth-daemon (>= 1.1.0),
+Depends: io.elementary.bluetooth-daemon (>= 8.0.0),
          ${misc:Depends},
          ${shlibs:Depends}
 Enhances: io.elementary.wingpanel
