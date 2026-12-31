@@ -21,4 +21,4 @@ Depends: io.elementary.bluetooth-daemon (>= 8.0.0),
          ${shlibs:Depends}
 Enhances: io.elementary.wingpanel
 Description: WingPanel Bluetooth Indicator
- WingPanel Bluetooth Indicator
+ Connect and disconnect paired Bluetooth devices
