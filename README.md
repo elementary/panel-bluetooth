@@ -1,6 +1,6 @@
 # Wingpanel Bluetooth Indicator
 [![Packaging status](https://repology.org/badge/tiny-repos/wingpanel-indicator-bluetooth.svg)](https://repology.org/metapackage/wingpanel-indicator-bluetooth)
-[![Translation status](https://l10n.elementaryos.org/widget/wingpanel/wingpanel-indicator-bluetooth/svg-badge.svg)](https://l10n.elementaryos.org/engage/wingpanel/)
+[![Translation status](https://l10n.elementaryos.org/widget/wingpanel/panel-bluetooth/svg-badge.svg)](https://l10n.elementaryos.org/engage/wingpanel/)
 
 ![Screenshot](data/screenshot.png?raw=true)
 
